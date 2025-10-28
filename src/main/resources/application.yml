@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: WebFlux OAuth2 Resource Server Sample
+    version: 0.0.1
+
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: "${AUTHORIZATION_SERVER_ISSUER_URL:https://auth-server.example.com/oauth/token}"
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+    operations-sorter: alpha
+    doc-expansion: none
+    filter: true
+    default-model-expand-depth: 1
+    default-model-rendering: example
+    display-request-duration: true
+    persist-authorization: true
+  api-docs:
+    path: /v3/api-docs
+    groups:
+      enabled: true
+  default-consumes-media-type: application/json
+  default-produces-media-type: application/json
+  show-actuator: true
+  cache:
+    disabled: true
