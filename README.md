@@ -1,4 +1,4 @@
-# Quitck Spring WebFlux OAuth2 Resource Server Sample Setup
+# Quick Spring WebFlux OAuth2 Resource Server Sample Setup
 
 Quick setup guide for Spring Security with WebFlux and JWT validation.
 
